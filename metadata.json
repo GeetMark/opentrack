@@ -1,0 +1,8 @@
+
+{
+  "name": "OpenTrack - App Update Monitor",
+  "description": "A developer-focused tool to track app versions, changelogs, and update history across different app stores using AI-powered insights.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
